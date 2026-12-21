@@ -11,3 +11,4 @@ for i, j in enumerate(s):
     else:
         temp+=j
         
+        
