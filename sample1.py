@@ -1,0 +1,1 @@
+print("welcome to sample 1")
