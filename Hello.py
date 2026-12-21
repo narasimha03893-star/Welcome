@@ -10,4 +10,3 @@ for i, j in enumerate(s):
         temp+="0"
     else:
         temp+=j
-print(temp)
